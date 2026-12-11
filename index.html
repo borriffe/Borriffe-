@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Borriffe Perfumaria — A arte das fragrâncias, história olfativa, notas por período do dia e Catálogo Brand 25ml.">
+    <title>Borriffe Perfumaria | A Arte das Fragrâncias</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cormorant Garamond, Great Vibes & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configuração Customizada do Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#081736',
+                            900: '#0b1e45',
+                            800: '#102859',
+                            700: '#183775',
+                        },
+                        gold: {
+                            200: '#f8efc8',
+                            300: '#f3e5ab',
+                            400: '#e2c26b',
+                            500: '#d4af37',
+                            600: '#b59124',
+                            700: '#8c6d14',
+                        },
+                        ivory: '#faf9f6'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        script: ['"Great Vibes"', 'cursive'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos Customizados, Animações e Refinamento Editorial -->
+    <style>
+        body {
+            background-color: #081736;
+            color: #f1f5f9;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-serif-luxury {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+
+        .font-script-luxury {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .gold-glow {
+            box-shadow: 0 22px 48px -16px rgba(2, 8, 23, 0.72), 0 0 0 1px rgba(212, 175, 55, 0.18);
+        }
+
+        .card-hover {
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(212, 175, 55, 0.85);
+            box-shadow: 0 24px 48px -16px rgba(2, 8, 23, 0.85), 0 0 24px -8px rgba(212, 175, 55, 0.25);
+        }
+
+        /* Sombra e realce do cabeçalho ao rolar */
+        .header-scrolled {
+            background-color: rgba(8, 23, 54, 0.98);
+            box-shadow: 0 10px 28px -14px rgba(0, 0, 0, 0.55);
+        }
+
+        /* Link ativo na navegação conforme a seção visível */
+        .nav-link-active {
+            color: #f3e5ab !important;
+            font-weight: 600;
+            position: relative;
+        }
+
+        .nav-link-active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 22px;
+            height: 2px;
+            background-color: #d4af37;
+            border-radius: 9999px;
+        }
+
+        /* Foco visível acessível em links e botões interativos */
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid #d4af37;
+            outline-offset: 2px;
+        }
+
+        /* Destaque sutil quando o feedback do carrinho muda */
+        @keyframes pulseFeedback {
+            0% { transform: scale(0.985); }
+            50% { transform: scale(1.012); }
+            100% { transform: scale(1); }
+        }
+
+        .feedback-pop {
+            animation: pulseFeedback 0.28s ease-out;
+        }
+
+        /* Destaque visual temporário ao focar ou rolar até o carrinho */
+        @keyframes cartHighlight {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.55); }
+            70% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 22px 48px -16px rgba(2, 8, 23, 0.72), 0 0 0 1px rgba(212, 175, 55, 0.18); }
+        }
+
+        .cart-section-focus {
+            animation: cartHighlight 0.9s ease-out;
+        }
+
+        /* Rotação ornamental sutil no hero */
+        @keyframes slowOrbit {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .orbit-slow {
+            animation: slowOrbit 90s linear infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950 bg-navy-950 text-slate-100">
+
+    <!-- =====================================================================
+         NAVEGAÇÃO SUPERIOR (AZUL-MARINHO PROFUNDO COM DETALHES EM DOURADO)
+    ====================================================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-950/95 backdrop-blur-md border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between md:justify-center h-20">
+                <!-- Marca e imagem no cabeçalho -->
+                <a href="#inicio" class="flex items-center gap-2.5 md:mr-6 font-serif-luxury text-xl sm:text-2xl font-semibold tracking-wide text-gold-300 shrink-0 rounded-full">
+                    <img
+                        src="https://i.postimg.cc/C1KK2pr7/Whats-App-Image-2026-12-08-at-13-01-11.jpg"
+                        alt="Borriffe Perfumaria"
+                        class="w-10 h-10 sm:w-11 sm:h-11 rounded-full object-cover border border-gold-500/70 shadow-sm"
+                        onerror="this.onerror=null;this.src='https://placehold.co/80x80/081736/d4af37?text=B';"
+                    >
+                    <span class="md:hidden">Borriffe</span>
+                </a>
+
+                <!-- Links Desktop Centralizados -->
+                <nav aria-label="Navegação principal" class="hidden md:flex items-center justify-center space-x-7 lg:space-x-10">
+                    <a href="#inicio" data-nav-link="inicio" class="nav-link text-xs uppercase tracking-[0.2em] text-slate-200 hover:text-gold-300 transition py-2">
+                        Início
+                    </a>
+                    <a href="#linha-brand-collection" data-nav-link="linha-brand-collection" class="nav-link text-xs uppercase tracking-[0.2em] text-slate-200 hover:text-gold-300 transition py-2">
+                        Miniaturas 25ml
+                    </a>
+                    <a href="#catalogo-brand" data-nav-link="catalogo-brand" class="nav-link text-xs uppercase tracking-[0.2em] text-slate-200 hover:text-gold-300 transition py-2">
+                        Catálogo Brand
+                    </a>
+                    <!-- Aba Destacada: Carrinho -->
+                    <a href="#carrinho" id="header-cart-link" data-nav-link="carrinho" class="px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.2em] font-semibold bg-gold-500 text-navy-950 border border-gold-400 hover:bg-gold-400 hover:border-gold-300 transition duration-300 shadow-sm inline-flex items-center gap-2">
+                        <i class="fa-solid fa-bag-shopping text-xs"></i>
+                        <span>Carrinho</span>
+                        <span id="nav-cart-badge" class="hidden px-2 py-0.5 rounded-full bg-navy-950 text-gold-300 text-[10px] font-bold">0</span>
+                    </a>
+                </nav>
+
+                <!-- Controles Mobile -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <a href="#carrinho" id="mobile-header-cart-link" class="px-3.5 py-2 rounded-full text-[11px] uppercase tracking-wider font-semibold bg-gold-500 text-navy-950 hover:bg-gold-400 transition inline-flex items-center gap-1.5">
+                        <i class="fa-solid fa-bag-shopping text-[11px]"></i>
+                        <span>Carrinho</span>
+                        <span id="mobile-nav-cart-badge" class="hidden px-1.5 py-0.5 rounded-full bg-navy-950 text-gold-300 text-[10px] font-bold leading-none">0</span>
+                    </a>
+                    <button id="mobile-menu-btn" type="button" class="text-gold-300 hover:text-white p-2.5 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold-500/50 transition" aria-label="Abrir Menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Expansível -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-b border-gold-500/25 px-6 pt-4 pb-6 space-y-2 shadow-2xl">
+            <a href="#inicio" class="block text-xs uppercase tracking-[0.2em] text-slate-200 hover:text-gold-300 py-3 border-b border-white/10">Início</a>
+            <a href="#linha-brand-collection" class="block text-xs uppercase tracking-[0.2em] text-slate-200 hover:text-gold-300 py-3 border-b border-white/10">Miniaturas 25ml</a>
+            <a href="#catalogo-brand" class="block text-xs uppercase tracking-[0.2em] text-slate-200 hover:text-gold-300 py-3 border-b border-white/10">Catálogo Brand</a>
+            <a href="#carrinho" class="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-gold-300 font-semibold py-3">
+                <span>Carrinho</span>
+                <span id="drawer-cart-count-label" class="px-2.5 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/40 text-gold-300 text-[11px] font-bold">0 itens</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         HERO SECTION (FUNDO AZUL-MARINHO PROFUNDO #081736 E DOURADO)
+    ====================================================================== -->
+    <section id="inicio" class="relative min-h-[90vh] flex flex-col items-center justify-center pt-28 pb-20 px-4 sm:px-6 bg-gradient-to-b from-navy-950 via-navy-950 to-navy-900 overflow-hidden">
+        <!-- Anéis ornamentais dourados sutis -->
+        <div class="absolute inset-0 pointer-events-none flex items-center justify-center">
+            <div class="w-[310px] h-[310px] sm:w-[560px] sm:h-[560px] rounded-full border border-dashed border-gold-500/20 orbit-slow"></div>
+            <div class="absolute w-[220px] h-[220px] sm:w-[400px] sm:h-[400px] rounded-full border border-gold-500/15"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center">
+            <span class="text-[11px] sm:text-xs uppercase tracking-[0.4em] text-gold-400 font-semibold mb-3">
+                Alta Perfumaria &amp; Curadoria
+            </span>
+
+            <div class="mb-2">
+                <div class="mt-2 flex justify-center">
+                    <img
+                        src="https://i.postimg.cc/C1KK2pr7/Whats-App-Image-2026-12-08-at-13-01-11.jpg"
+                        alt="Borriffe Perfumaria"
+                        class="max-w-full w-auto h-auto rounded-2xl shadow-md"
+                        onerror="this.onerror=null;this.src='https://placehold.co/480x240/081736/d4af37?text=Borriffe+Perfumaria';"
+                    >
+                </div>
+            </div>
+
+            <!-- Linha Ornamental Dourada -->
+            <div class="flex items-center justify-center space-x-4 my-7">
+                <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-r from-transparent to-gold-500"></span>
+                <i class="fa-regular fa-gem text-gold-400 text-xs"></i>
+                <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-l from-transparent to-gold-500"></span>
+            </div>
+
+            <h1 class="font-serif-luxury text-3xl sm:text-5xl md:text-6xl font-medium tracking-wide text-white leading-tight mb-5">
+                A essência da elegância em cada <span class="italic text-gold-400">borrifada</span>
+            </h1>
+
+            <!-- Descrição Editorial da Imagem em Destaque -->
+            <div class="max-w-2xl mx-auto bg-navy-900/90 border border-gold-500/35 rounded-2xl px-6 py-5 sm:px-8 sm:py-6 mb-10 shadow-lg">
+                <p class="font-serif-luxury italic text-lg sm:text-2xl text-slate-100 leading-relaxed">
+                    Aqui você encontra perfumes selecionados para quem ama qualidade, fixação e aquele toque de exclusividade no dia a dia. Explore nossas fragrâncias e descubra o aroma que vai marcar sua presença por onde passar.
+                    <span class="not-italic font-sans text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-gold-400 block mt-3">
+                        Borriffe: perfumar é viver.
+                    </span>
+                </p>
+            </div>
+
+            <!-- Botões de Ação -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+                <a href="#catalogo-brand" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-500 text-navy-950 font-semibold text-xs uppercase tracking-[0.2em] hover:bg-gold-400 transition shadow-lg shadow-gold-500/15">
+                    Acessar Catálogo Brand
+                </a>
+            </div>
+        </div>
+
+        <!-- Indicador de Rolagem -->
+        <a href="#linha-brand-collection" aria-label="Rolar para Linha Brand Collection" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-gold-400/85 hover:text-gold-300 transition animate-bounce p-2 rounded-full">
+            <i class="fa-solid fa-chevron-down text-sm"></i>
+        </a>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 2: LINHA BRAND COLLECTION (EDITORIAL APÓS O HERO)
+    ====================================================================== -->
+    <section id="linha-brand-collection" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-navy-950 border-t border-gold-500/20 scroll-mt-20">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-navy-900/90 border border-gold-500/35 rounded-3xl p-7 sm:p-11 lg:p-14 text-center gold-glow">
+                <span class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-navy-950 border border-gold-500/40 text-gold-300 text-xs uppercase tracking-[0.22em] font-semibold mb-5 shadow-sm">
+                    <i class="fa-solid fa-sparkles text-[10px] text-gold-400"></i>
+                    <span>Miniaturas 25ml</span>
+                </span>
+
+                <h2 class="font-serif-luxury text-3xl sm:text-4xl md:text-5xl font-semibold text-white leading-snug mb-8">
+                    ✨ PEQUENOS NO TAMANHO, GIGANTES NA SOFISTICAÇÃO!
+                    <span class="block text-2xl sm:text-3xl md:text-4xl text-gold-300 italic font-medium mt-2">
+                        Conheça a Linha Brand Collection! 💎
+                    </span>
+                </h2>
+
+                <div class="space-y-5 text-sm sm:text-base md:text-lg text-slate-200 font-light leading-relaxed max-w-3xl mx-auto text-center">
+                    <p>
+                        Inspirada nas notas olfativas de grandes marcas internacionais e renomadas, ela traz fragrâncias marcantes, envolventes e cheias de personalidade.
+                    </p>
+                    <p>
+                        Além de perfumes irresistíveis, os frascos são um charme à parte! Perfeitos para conhecer, colecionar e levar por onde for.
+                    </p>
+                    <p>
+                        E sabe aquele perfume que, quando alguém sente, jamais imagina que custou tão pouco? É exatamente essa experiência! 🤌🏼
+                    </p>
+                    <p class="font-medium text-gold-300">
+                        25 ml de pura sofisticação para acompanhar você em todos os momentos.
+                    </p>
+                    <p>
+                        Conheça, escolha sua fragrância favorita e garanta já a sua miniatura Brand Collection!
+                    </p>
+                    <p class="font-serif-luxury italic text-xl sm:text-2xl text-gold-300 pt-2">
+                        Porque estar sempre cheirosa também é um luxo que cabe na bolsa! 🥂
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 3: ABA "CATÁLOGO BRAND" (VITRINE DE FRAGRÂNCIAS 25ML)
+    ====================================================================== -->
+    <section id="catalogo-brand" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-navy-950 border-t border-gold-500/20 scroll-mt-20">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Cabeçalho da Aba Catálogo Brand -->
+            <div class="flex flex-col items-center text-center mb-12">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-navy-900 border border-gold-500/40 text-gold-300 text-xs uppercase tracking-[0.25em] font-semibold mb-4 shadow-sm">
+                    <i class="fa-solid fa-crown text-[10px] text-gold-400"></i>
+                    <span>Aba Oficial</span>
+                </div>
+                <h2 class="font-serif-luxury text-4xl sm:text-5xl font-semibold text-white mb-4">
+                    Catálogo Brand
+                </h2>
+                <p class="max-w-xl text-sm sm:text-base text-slate-300 font-light">
+                    Nossa vitrine dedicada às fragrâncias selecionadas da Borriffe Perfumaria em apresentação compacta de 25ml.
+                </p>
+            </div>
+
+            <!-- Painel Editorial + Grid dos Anúncios Oficiais -->
+            <div class="bg-navy-900/80 border border-gold-500/30 rounded-3xl p-6 sm:p-10 lg:p-12 text-center gold-glow">
+                <!-- Grade de Anúncios Oficiais -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mb-10">
+
+                    <!-- Card 1 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/YSjmZFPM/Whats-App-Image-2026-12-07-at-12-58-54.jpg"
+                                    alt="Azzaro the most wanted - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #01
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Azzaro the most wanted
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn"
+                            type="button"
+                            data-product="Azzaro the most wanted"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/25BSn7JW/Whats-App-Image-2026-12-07-at-12-58-54-(2).jpg"
+                                    alt="Prada Paradoxe - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #02
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Prada Paradoxe
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-2"
+                            type="button"
+                            data-product="Prada Paradoxe"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/8CWT7PJc/Whats-App-Image-2026-12-07-at-12-58-54-(1).jpg"
+                                    alt="Light Blue - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #03
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Light Blue
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-3"
+                            type="button"
+                            data-product="Light Blue"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/wMBKQ6vy/Whats-App-Image-2026-12-07-at-12-58-53.jpg"
+                                    alt="Olympea - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #04
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Olympea
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-4"
+                            type="button"
+                            data-product="Olympea"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/MTWgzW1r/Whats-App-Image-2026-12-07-at-12-58-53-(4).jpg"
+                                    alt="Bonne Étoile - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #05
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Bonne Étoile
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-5"
+                            type="button"
+                            data-product="Bonne Étoile"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/J7YSWC0Q/Whats-App-Image-2026-12-07-at-12-58-53-(3).jpg"
+                                    alt="212 sexy - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #06
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    212 sexy
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-6"
+                            type="button"
+                            data-product="212 sexy"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/ZqjVF6yX/Whats-App-Image-2026-12-07-at-12-58-52-(3).jpg"
+                                    alt="212 vip men - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #07
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    212 vip men
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-7"
+                            type="button"
+                            data-product="212 vip men"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/G3fg5PS1/Whats-App-Image-2026-12-07-at-12-58-52.jpg"
+                                    alt="Cacharel Amor amor - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #08
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Cacharel Amor amor
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-8"
+                            type="button"
+                            data-product="Cacharel Amor amor"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/kXkZBNxz/Whats-App-Image-2026-12-07-at-12-58-53-(2).jpg"
+                                    alt="Moschino Toy 2 - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #09
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Moschino Toy 2
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-9"
+                            type="button"
+                            data-product="Moschino Toy 2"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 10 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/V6LZ3K8s/Whats-App-Image-2026-12-07-at-12-58-53-(1).jpg"
+                                    alt="212 heroes fem - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #10
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    212 heroes fem
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-10"
+                            type="button"
+                            data-product="212 heroes fem"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 11 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/1tjBbPBd/Whats-App-Image-2026-12-07-at-12-58-52-(2).jpg"
+                                    alt="212 vip rose - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #11
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    212 vip rose
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-11"
+                            type="button"
+                            data-product="212 vip rose"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 12 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/rpyvkVGy/Whats-App-Image-2026-12-07-at-12-58-52-(1).jpg"
+                                    alt="212 vip fem - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #12
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    212 vip fem
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-12"
+                            type="button"
+                            data-product="212 vip fem"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 13 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/mrkyCw0p/Whats-App-Image-2026-12-08-at-15-10-21-(1).jpg"
+                                    alt="Le Beau - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #13
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Le Beau - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-13"
+                            type="button"
+                            data-product="Le Beau - 25ml"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 14 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/dQrm2Dxq/Whats-App-Image-2026-12-08-at-15-10-21.jpg"
+                                    alt="Chloe - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #14
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Chloe - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-14"
+                            type="button"
+                            data-product="Chloe - 25ml"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 15 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/sXSS40KH/Whats-App-Image-2026-12-08-at-15-10-20-(4).jpg"
+                                    alt="Versace pour homme - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #15
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Versace pour homme - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-15"
+                            type="button"
+                            data-product="Versace pour homme - 25ml"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 16 -->
+                    <div class="bg-navy-950/95 border border-gold-500/35 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/20">
+                                <img
+                                    src="https://i.postimg.cc/yN3S7bqD/Whats-App-Image-2026-12-08-at-15-10-20-(3).jpg"
+                                    alt="La nuit - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #16
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    La nuit - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            id="add-to-cart-btn-16"
+                            type="button"
+                            data-product="La nuit - 25ml"
+                            data-price="99.00"
+                            class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                        >
+                            <i class="fa-solid fa-bag-shopping text-sm"></i>
+                            <span>Adicionar ao carrinho</span>
+                        </button>
+                    </div>
+
+                    <!-- Card 17 (Destaque Lançamento) -->
+                    <div class="bg-navy-950/95 border border-gold-500/60 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/25">
+                                <img
+                                    src="https://i.postimg.cc/sxsB9fvb/Whats-App-Image-2026-12-08-at-15-10-20-(2).jpg"
+                                    alt="Libre berry - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #17
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Libre berry - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <div>
+                            <button
+                                id="add-to-cart-btn-17"
+                                type="button"
+                                data-product="Libre berry - 25ml"
+                                data-price="99.00"
+                                class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                            >
+                                <i class="fa-solid fa-bag-shopping text-sm"></i>
+                                <span>Adicionar ao carrinho</span>
+                            </button>
+                            <div class="mt-3 flex items-center justify-center">
+                                <span class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-navy-900 text-gold-300 border border-gold-400/50 text-[11px] uppercase tracking-[0.22em] font-semibold shadow-sm">
+                                    <i class="fa-solid fa-sparkles text-[10px] text-gold-400"></i>
+                                    <span>Lançamento</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 18 (Destaque Lançamento) -->
+                    <div class="bg-navy-950/95 border border-gold-500/60 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/25">
+                                <img
+                                    src="https://i.postimg.cc/cChvDq33/Whats-App-Image-2026-12-08-at-15-10-20-(1).jpg"
+                                    alt="Paradoxe radical - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #18
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Paradoxe radical - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <div>
+                            <button
+                                id="add-to-cart-btn-18"
+                                type="button"
+                                data-product="Paradoxe radical - 25ml"
+                                data-price="99.00"
+                                class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                            >
+                                <i class="fa-solid fa-bag-shopping text-sm"></i>
+                                <span>Adicionar ao carrinho</span>
+                            </button>
+                            <div class="mt-3 flex items-center justify-center">
+                                <span class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-navy-900 text-gold-300 border border-gold-400/50 text-[11px] uppercase tracking-[0.22em] font-semibold shadow-sm">
+                                    <i class="fa-solid fa-sparkles text-[10px] text-gold-400"></i>
+                                    <span>Lançamento</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 19 (Destaque Lançamento) -->
+                    <div class="bg-navy-950/95 border border-gold-500/60 rounded-2xl p-5 text-left shadow-md card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-full h-64 rounded-xl overflow-hidden bg-navy-900 mb-4 border border-gold-500/25">
+                                <img
+                                    src="https://i.postimg.cc/7PnJPzRP/Whats-App-Image-2026-12-08-at-15-10-20.jpg"
+                                    alt="Valentino roma extradose - 25ml"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/400x400/081736/d4af37?text=Borriffe+25ml';"
+                                >
+                            </div>
+                            <div class="space-y-1 mb-4">
+                                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                    Anúncio Oficial #19
+                                </span>
+                                <h4 class="font-serif-luxury text-2xl text-white font-semibold">
+                                    Valentino roma extradose - 25ml
+                                </h4>
+                                <p class="text-lg font-semibold text-gold-300">
+                                    R$ 99,00
+                                </p>
+                            </div>
+                        </div>
+                        <div>
+                            <button
+                                id="add-to-cart-btn-19"
+                                type="button"
+                                data-product="Valentino roma extradose - 25ml"
+                                data-price="99.00"
+                                class="add-to-cart-btn w-full py-3.5 px-5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-sm cursor-pointer"
+                            >
+                                <i class="fa-solid fa-bag-shopping text-sm"></i>
+                                <span>Adicionar ao carrinho</span>
+                            </button>
+                            <div class="mt-3 flex items-center justify-center">
+                                <span class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-navy-900 text-gold-300 border border-gold-400/50 text-[11px] uppercase tracking-[0.22em] font-semibold shadow-sm">
+                                    <i class="fa-solid fa-sparkles text-[10px] text-gold-400"></i>
+                                    <span>Lançamento</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Observação Editorial sobre a Linha Brand -->
+                <div class="max-w-3xl mx-auto mb-8 bg-navy-950/90 border border-gold-500/35 rounded-2xl px-5 py-4 sm:px-7 sm:py-5 text-left flex items-start gap-3.5 shadow-sm">
+                    <div class="w-8 h-8 rounded-full bg-navy-900 border border-gold-500/45 flex items-center justify-center shrink-0 mt-0.5 text-gold-400 shadow-sm">
+                        <i class="fa-solid fa-circle-info text-xs"></i>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed">
+                        <strong class="font-semibold text-gold-300">Observação:</strong> Os perfumes Brand são perfumes inspirados em grandes marcas presentes no mercado, oferecendo excelente fixação e sofisticação em frascos de 25ml.
+                    </p>
+                </div>
+
+                <!-- Feedback Compartilhado do Carrinho -->
+                <div id="cart-feedback" class="max-w-2xl mx-auto mb-10 text-xs sm:text-sm text-center text-slate-100 bg-navy-950 border border-gold-500/60 rounded-2xl py-3.5 px-5 hidden flex-col sm:flex-row items-center justify-center gap-3 shadow-md" role="status" aria-live="polite">
+                    <div>
+                        Adicionado ao carrinho! Total de itens: <strong id="cart-count" class="text-gold-300">0</strong> (R$ <span id="cart-total" class="text-gold-300 font-semibold">0,00</span>)
+                    </div>
+                    <a href="#carrinho" class="text-[11px] uppercase tracking-wider font-semibold text-gold-300 underline hover:text-white">
+                        Ver carrinho
+                    </a>
+                    <button id="clear-cart-btn" type="button" class="text-[11px] uppercase tracking-wider font-semibold text-slate-300 underline hover:text-gold-300 cursor-pointer">
+                        Limpar seleção
+                    </button>
+                </div>
+
+                <a
+                    href="https://instagram.com/borriffe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center space-x-2.5 px-7 py-3.5 rounded-full bg-navy-950 text-gold-300 border border-gold-500/50 text-xs uppercase tracking-[0.2em] font-medium hover:bg-gold-500 hover:text-navy-950 hover:border-gold-500 transition shadow-sm"
+                >
+                    <i class="fa-brands fa-instagram text-base"></i>
+                    <span>Acessar Instagram</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 3B: CARRINHO DE PEDIDOS (#CARRINHO)
+    ====================================================================== -->
+    <section id="carrinho" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-navy-950 border-t border-gold-500/20 scroll-mt-20">
+        <div class="max-w-5xl mx-auto">
+
+            <!-- Cabeçalho da Seção Carrinho -->
+            <div class="flex flex-col items-center text-center mb-12">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-navy-900 border border-gold-500/40 text-gold-300 text-xs uppercase tracking-[0.25em] font-semibold mb-4 shadow-sm">
+                    <i class="fa-solid fa-bag-shopping text-[11px] text-gold-400"></i>
+                    <span>Seu Pedido</span>
+                </div>
+                <h2 class="font-serif-luxury text-4xl sm:text-5xl font-semibold text-white mb-4">
+                    Carrinho de Compras
+                </h2>
+                <p class="max-w-xl text-sm sm:text-base text-slate-300 font-light">
+                    Confira as fragrâncias 25ml selecionadas no Catálogo Brand, ajuste as quantidades e envie seu pedido diretamente via WhatsApp.
+                </p>
+            </div>
+
+            <!-- Painel do Carrinho -->
+            <div id="cart-panel" class="bg-navy-900/90 border border-gold-500/35 rounded-3xl p-6 sm:p-10 gold-glow transition-all duration-300">
+
+                <!-- Estado Vazio -->
+                <div id="cart-empty-state" class="text-center py-10">
+                    <div class="w-16 h-16 rounded-full bg-navy-950 border border-gold-500/45 flex items-center justify-center mx-auto mb-4 text-gold-400 shadow-sm">
+                        <i class="fa-solid fa-bag-shopping text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif-luxury text-2xl sm:text-3xl text-white font-semibold mb-2">
+                        Seu carrinho está vazio
+                    </h3>
+                    <p class="text-sm text-slate-300 font-light max-w-md mx-auto mb-6">
+                        Explore as fragrâncias de 25ml do Catálogo Brand e clique em <strong class="text-gold-300 font-medium">Adicionar ao carrinho</strong> para montar seu pedido.
+                    </p>
+                    <a href="#catalogo-brand" class="inline-flex items-center space-x-2 px-7 py-3.5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-gold-400 transition shadow-sm">
+                        <i class="fa-solid fa-crown text-xs"></i>
+                        <span>Explorar Catálogo Brand</span>
+                    </a>
+                </div>
+
+                <!-- Estado Preenchido com Itens -->
+                <div id="cart-filled-state" class="hidden space-y-8">
+                    <div id="cart-items-list" class="divide-y divide-gold-500/20 bg-navy-950/90 rounded-2xl border border-gold-500/25 px-4 sm:px-6">
+                        <!-- Itens renderizados dinamicamente via JavaScript -->
+                    </div>
+
+                    <!-- Resumo Financeiro e Ações -->
+                    <div class="bg-navy-950/90 rounded-2xl border border-gold-500/35 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 shadow-md">
+                        <div class="space-y-1 text-left">
+                            <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-semibold block">
+                                Resumo do Pedido
+                            </span>
+                            <p class="text-sm text-slate-300">
+                                Total de unidades (25ml): <strong id="cart-summary-units" class="text-white">0</strong>
+                            </p>
+                            <p class="font-serif-luxury text-3xl sm:text-4xl font-semibold text-white">
+                                Total: <span id="cart-grand-total" class="text-gold-300">R$ 0,00</span>
+                            </p>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                            <button
+                                id="cart-section-clear-btn"
+                                type="button"
+                                class="px-5 py-3.5 rounded-full bg-navy-900 border border-gold-500/35 text-slate-200 text-xs uppercase tracking-[0.18em] font-medium hover:border-red-400 hover:text-red-300 transition cursor-pointer inline-flex items-center justify-center gap-2"
+                            >
+                                <i class="fa-regular fa-trash-can text-sm"></i>
+                                <span>Limpar carrinho</span>
+                            </button>
+
+                            <a
+                                id="whatsapp-order-btn"
+                                href="https://wa.me/5519995529462"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="px-7 py-3.5 rounded-full bg-gold-500 text-navy-950 text-xs uppercase tracking-[0.18em] font-semibold hover:bg-gold-400 transition shadow-md inline-flex items-center justify-center gap-2.5"
+                            >
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Enviar pedido via WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 4: CONVITE FINAL (INSTAGRAM & WHATSAPP) & RODAPÉ
+    ====================================================================== -->
+    <footer class="bg-navy-950 border-t border-gold-500/20 pt-20 pb-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto text-center">
+
+            <!-- Bloco de Destaque Final em Azul-Marinho Profundo para Contraste Sofisticado -->
+            <div class="bg-navy-900 border border-gold-500/35 rounded-3xl p-8 sm:p-12 mb-16 shadow-xl">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 block mb-2">
+                    Conecte-se Conosco
+                </span>
+                <h2 class="font-serif-luxury text-3xl sm:text-4xl text-white font-semibold mb-4">
+                    Acompanhe a Borriffe e Fale com Nossa Equipe
+                </h2>
+                <p class="max-w-xl mx-auto text-sm text-slate-300 font-light leading-relaxed mb-8">
+                    Fique por dentro das novidades do nosso <strong class="text-gold-300 font-medium">Catálogo Brand</strong>, dicas de fixação, lançamentos e atendimento personalizado pelos nossos canais oficiais.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a
+                        href="https://instagram.com/borriffe"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Acessar Instagram da Borriffe Perfumaria"
+                        class="w-full sm:w-auto inline-flex items-center justify-center space-x-3 px-8 py-4 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 text-navy-950 font-semibold text-xs sm:text-sm uppercase tracking-widest hover:scale-105 transition duration-300 shadow-lg shadow-gold-500/20"
+                    >
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                        <span>Acessar Instagram</span>
+                    </a>
+
+                    <a
+                        href="https://wa.me/5519995529462"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Falar no WhatsApp com a Borriffe Perfumaria"
+                        class="w-full sm:w-auto inline-flex items-center justify-center space-x-3 px-8 py-4 rounded-full bg-navy-950/80 border border-gold-400/50 text-gold-300 font-semibold text-xs sm:text-sm uppercase tracking-widest hover:bg-gold-500 hover:text-navy-950 hover:border-gold-500 transition duration-300 shadow-lg"
+                    >
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Falar no WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Rodapé Inferior Clean -->
+            <div class="flex flex-col sm:flex-row items-center justify-between pt-8 border-t border-gold-500/20 text-xs text-slate-300 gap-4">
+                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-6 gap-y-2">
+                    <a href="#inicio" class="hover:text-gold-300 transition">Início</a>
+                    <a href="#catalogo-brand" class="hover:text-gold-300 transition">Catálogo Brand</a>
+                    <a href="https://instagram.com/borriffe" target="_blank" rel="noopener noreferrer" class="hover:text-gold-300 transition">Instagram</a>
+                    <a href="https://wa.me/5519995529462" target="_blank" rel="noopener noreferrer" class="hover:text-gold-300 transition">WhatsApp</a>
+                </div>
+
+                <p class="text-slate-400">
+                    &copy; 2026 Borriffe Perfumaria. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         JAVASCRIPT INTERATIVO (MENU MOBILE, CABEÇALHO, SCROLL SPY & CARRINHO)
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                const navbar = document.getElementById('navbar');
+                const navLinks = document.querySelectorAll('.nav-link[data-nav-link]');
+                const sections = ['inicio', 'linha-brand-collection', 'catalogo-brand', 'carrinho']
+                    .map((id) => document.getElementById(id))
+                    .filter(Boolean);
+
+                /**
+                 * Atualiza a aparência do cabeçalho ao rolar a página e destaca
+                 * o item de navegação correspondente à seção visível.
+                 */
+                const handleScroll = () => {
+                    try {
+                        if (navbar) {
+                            if (window.scrollY > 12) {
+                                navbar.classList.add('header-scrolled');
+                            } else {
+                                navbar.classList.remove('header-scrolled');
+                            }
+                        }
+
+                        const scrollPosition = window.scrollY + 150;
+                        let currentSectionId = 'inicio';
+
+                        sections.forEach((sec) => {
+                            if (scrollPosition >= sec.offsetTop) {
+                                currentSectionId = sec.id;
+                            }
+                        });
+
+                        navLinks.forEach((link) => {
+                            const targetId = link.getAttribute('data-nav-link');
+                            link.classList.toggle('nav-link-active', targetId === currentSectionId);
+                        });
+                    } catch (scrollErr) {
+                        console.error('Erro no controle de rolagem:', scrollErr);
+                    }
+                };
+
+                window.addEventListener('scroll', handleScroll, { passive: true });
+                handleScroll();
+
+                // Menu mobile acessível com suporte a tecla Escape e fechamento ao selecionar link
+                const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+                const mobileMenu = document.getElementById('mobile-menu');
+                const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+                /**
+                 * Alterna a visibilidade do menu móvel e atualiza atributos ARIA e ícone.
+                 * @param {boolean} isOpen
+                 */
+                const setMobileMenuState = (isOpen) => {
+                    if (!mobileMenu || !mobileMenuBtn) return;
+                    mobileMenu.classList.toggle('hidden', !isOpen);
+                    mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+                    mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Fechar Menu' : 'Abrir Menu');
+                    if (mobileMenuIcon) {
+                        mobileMenuIcon.className = isOpen ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+                    }
+                };
+
+                if (mobileMenuBtn && mobileMenu) {
+                    mobileMenuBtn.addEventListener('click', () => {
+                        const isCurrentlyHidden = mobileMenu.classList.contains('hidden');
+                        setMobileMenuState(isCurrentlyHidden);
+                    });
+
+                    mobileMenu.querySelectorAll('a').forEach((link) => {
+                        link.addEventListener('click', () => {
+                            setMobileMenuState(false);
+                        });
+                    });
+
+                    document.addEventListener('keydown', (event) => {
+                        if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                            setMobileMenuState(false);
+                        }
+                    });
+                }
+
+                // Destaque visual ao navegar diretamente para o carrinho pelo cabeçalho
+                const cartPanel = document.getElementById('cart-panel');
+                const triggerCartFocus = () => {
+                    if (!cartPanel) return;
+                    cartPanel.classList.remove('cart-section-focus');
+                    void cartPanel.offsetWidth;
+                    cartPanel.classList.add('cart-section-focus');
+                };
+
+                ['header-cart-link', 'mobile-header-cart-link'].forEach((id) => {
+                    const el = document.getElementById(id);
+                    if (el) {
+                        el.addEventListener('click', () => {
+                            setTimeout(triggerCartFocus, 180);
+                        });
+                    }
+                });
+
+                // Sistema interativo do carrinho sincronizado com o Catálogo Brand e a seção #carrinho
+                const addToCartBtns = document.querySelectorAll('.add-to-cart-btn');
+                const cartFeedback = document.getElementById('cart-feedback');
+                const cartCountEl = document.getElementById('cart-count');
+                const cartTotalEl = document.getElementById('cart-total');
+                const clearCartBtn = document.getElementById('clear-cart-btn');
+                const cartSectionClearBtn = document.getElementById('cart-section-clear-btn');
+                const navCartBadge = document.getElementById('nav-cart-badge');
+                const mobileNavCartBadge = document.getElementById('mobile-nav-cart-badge');
+                const drawerCartCountLabel = document.getElementById('drawer-cart-count-label');
+                const cartEmptyState = document.getElementById('cart-empty-state');
+                const cartFilledState = document.getElementById('cart-filled-state');
+                const cartItemsList = document.getElementById('cart-items-list');
+                const cartSummaryUnits = document.getElementById('cart-summary-units');
+                const cartGrandTotal = document.getElementById('cart-grand-total');
+                const whatsappOrderBtn = document.getElementById('whatsapp-order-btn');
+
+                // Mapa de itens no carrinho: chave = nome do produto, valor = { key, name, price, qty, image }
+                const cartItems = new Map();
+                const buttonToKey = new Map();
+
+                /**
+                 * Escapa caracteres especiais para prevenir inserção HTML indevida em atributos e textos.
+                 * @param {string} str
+                 */
+                const escapeHTML = (str) => {
+                    return String(str)
+                        .replace(/&/g, '&amp;')
+                        .replace(/</g, '&lt;')
+                        .replace(/>/g, '&gt;')
+                        .replace(/"/g, '&quot;')
+                        .replace(/'/g, '&#39;');
+                };
+
+                /**
+                 * Formata valor numérico em moeda BRL (ex.: R$ 99,00).
+                 * @param {number} value
+                 */
+                const formatBRL = (value) => {
+                    const safeValue = Number.isFinite(value) ? value : 0;
+                    return safeValue.toLocaleString('pt-BR', {
+                        style: 'currency',
+                        currency: 'BRL'
+                    });
+                };
+
+                /**
+                 * Formata valor numérico com duas casas decimais usando vírgula (ex.: 99,00).
+                 * @param {number} value
+                 */
+                const formatNumberBRL = (value) => {
+                    const safeValue = Number.isFinite(value) ? value : 0;
+                    return safeValue.toFixed(2).replace('.', ',');
+                };
+
+                /**
+                 * Calcula o total de unidades e o valor financeiro total no carrinho.
+                 */
+                const getTotals = () => {
+                    let units = 0;
+                    let total = 0;
+                    cartItems.forEach((item) => {
+                        units += item.qty;
+                        total += item.qty * item.price;
+                    });
+                    return { units, total };
+                };
+
+                /**
+                 * Atualiza o texto e ícone dos botões "Adicionar ao carrinho" no catálogo.
+                 */
+                const syncCatalogButtons = () => {
+                    addToCartBtns.forEach((btn) => {
+                        const key = buttonToKey.get(btn);
+                        const qty = key && cartItems.has(key) ? cartItems.get(key).qty : 0;
+                        if (qty > 0) {
+                            btn.innerHTML = `<i class="fa-solid fa-check text-sm"></i><span>Adicionar ao carrinho (${qty})</span>`;
+                        } else {
+                            btn.innerHTML = `<i class="fa-solid fa-bag-shopping text-sm"></i><span>Adicionar ao carrinho</span>`;
+                        }
+                    });
+                };
+
+                /**
+                 * Monta a URL do WhatsApp com a lista detalhada dos itens e valor total do pedido.
+                 * @param {number} units
+                 * @param {number} total
+                 */
+                const buildWhatsAppLink = (units, total) => {
+                    const lines = [
+                        'Olá Borriffe Perfumaria! Gostaria de finalizar meu pedido do Catálogo Brand (25ml):',
+                        ''
+                    ];
+                    cartItems.forEach((item) => {
+                        const subtotal = item.qty * item.price;
+                        lines.push(`• ${item.name} — ${item.qty}x (${formatBRL(item.price)}) = ${formatBRL(subtotal)}`);
+                    });
+                    lines.push('');
+                    lines.push(`Total de itens: ${units}`);
+                    lines.push(`Valor total: ${formatBRL(total)}`);
+
+                    const encodedText = encodeURIComponent(lines.join('\n'));
+                    return `https://wa.me/5519995529462?text=${encodedText}`;
+                };
+
+                /**
+                 * Renderiza o estado vazio ou a lista dinâmica de itens na seção #carrinho.
+                 * @param {number} units
+                 * @param {number} total
+                 */
+                const renderCartItemsSection = (units, total) => {
+                    if (!cartEmptyState || !cartFilledState || !cartItemsList) return;
+
+                    if (units === 0) {
+                        cartEmptyState.classList.remove('hidden');
+                        cartFilledState.classList.add('hidden');
+                        cartItemsList.innerHTML = '';
+                        if (whatsappOrderBtn) {
+                            whatsappOrderBtn.setAttribute('href', 'https://wa.me/5519995529462');
+                        }
+                        return;
+                    }
+
+                    cartEmptyState.classList.add('hidden');
+                    cartFilledState.classList.remove('hidden');
+
+                    const rowsHtml = [];
+                    cartItems.forEach((item) => {
+                        const subtotal = item.qty * item.price;
+                        const safeName = escapeHTML(item.name);
+                        const safeKey = escapeHTML(item.key);
+                        const safeImage = escapeHTML(item.image);
+
+                        rowsHtml.push(`
+                            <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div class="flex items-center gap-4 min-w-0">
+                                    <img
+                                        src="${safeImage}"
+                                        alt="${safeName}"
+                                        class="w-16 h-16 rounded-xl object-cover border border-gold-500/40 shrink-0 bg-navy-900"
+                                        onerror="this.onerror=null;this.src='https://placehold.co/120x120/081736/d4af37?text=25ml';"
+                                    >
+                                    <div class="min-w-0">
+                                        <h3 class="font-serif-luxury text-xl text-white font-semibold truncate">${safeName}</h3>
+                                        <p class="text-xs text-slate-300">Unitário: <span class="text-gold-300">${formatBRL(item.price)}</span></p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center justify-between sm:justify-end gap-4 sm:gap-6">
+                                    <!-- Controles de quantidade -->
+                                    <div class="inline-flex items-center rounded-full border border-gold-500/40 bg-navy-900 px-1.5 py-1">
+                                        <button
+                                            type="button"
+                                            data-cart-action="decrease"
+                                            data-cart-key="${safeKey}"
+                                            aria-label="Diminuir quantidade de ${safeName}"
+                                            class="w-7 h-7 rounded-full flex items-center justify-center text-gold-300 hover:bg-navy-800 transition cursor-pointer"
+                                        >
+                                            <i class="fa-solid fa-minus text-[10px]"></i>
+                                        </button>
+                                        <span class="px-3 text-xs font-semibold text-white min-w-[2rem] text-center">${item.qty}</span>
+                                        <button
+                                            type="button"
+                                            data-cart-action="increase"
+                                            data-cart-key="${safeKey}"
+                                            aria-label="Aumentar quantidade de ${safeName}"
+                                            class="w-7 h-7 rounded-full flex items-center justify-center text-gold-300 hover:bg-navy-800 transition cursor-pointer"
+                                        >
+                                            <i class="fa-solid fa-plus text-[10px]"></i>
+                                        </button>
+                                    </div>
+
+                                    <!-- Subtotal -->
+                                    <div class="text-right min-w-[92px]">
+                                        <span class="text-[10px] uppercase tracking-wider text-slate-400 block">Subtotal</span>
+                                        <strong class="text-sm font-semibold text-gold-300">${formatBRL(subtotal)}</strong>
+                                    </div>
+
+                                    <!-- Remover item -->
+                                    <button
+                                        type="button"
+                                        data-cart-action="remove"
+                                        data-cart-key="${safeKey}"
+                                        aria-label="Remover ${safeName} do carrinho"
+                                        class="p-2 rounded-full text-slate-400 hover:text-red-300 hover:bg-red-950/60 transition cursor-pointer"
+                                    >
+                                        <i class="fa-solid fa-xmark text-sm"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        `);
+                    });
+
+                    cartItemsList.innerHTML = rowsHtml.join('');
+
+                    if (cartSummaryUnits) {
+                        cartSummaryUnits.textContent = String(units);
+                    }
+                    if (cartGrandTotal) {
+                        cartGrandTotal.textContent = formatBRL(total);
+                    }
+                    if (whatsappOrderBtn) {
+                        whatsappOrderBtn.setAttribute('href', buildWhatsAppLink(units, total));
+                    }
+                };
+
+                /**
+                 * Sincroniza todos os indicadores visuais, badges, feedback e seção do carrinho.
+                 */
+                const renderCartState = () => {
+                    const { units, total } = getTotals();
+
+                    [navCartBadge, mobileNavCartBadge].forEach((badge) => {
+                        if (!badge) return;
+                        badge.textContent = String(units);
+                        badge.classList.toggle('hidden', units === 0);
+                    });
+
+                    if (drawerCartCountLabel) {
+                        drawerCartCountLabel.textContent = `${units} ${units === 1 ? 'item' : 'itens'}`;
+                    }
+
+                    if (cartFeedback && cartCountEl && cartTotalEl) {
+                        cartCountEl.textContent = String(units);
+                        cartTotalEl.textContent = formatNumberBRL(total);
+
+                        if (units > 0) {
+                            cartFeedback.classList.remove('hidden');
+                            cartFeedback.classList.remove('feedback-pop');
+                            void cartFeedback.offsetWidth;
+                            cartFeedback.classList.add('feedback-pop');
+                        } else {
+                            cartFeedback.classList.add('hidden');
+                        }
+                    }
+
+                    syncCatalogButtons();
+                    renderCartItemsSection(units, total);
+                };
+
+                /**
+                 * Remove todos os itens do carrinho e atualiza a interface.
+                 */
+                const clearAllCartItems = () => {
+                    cartItems.clear();
+                    renderCartState();
+                };
+
+                if (addToCartBtns.length > 0) {
+                    addToCartBtns.forEach((btn, idx) => {
+                        const rawName = btn.getAttribute('data-product') || `Borriffe Brand - 25ml (#${String(idx + 1).padStart(2, '0')})`;
+                        const parsedPrice = parseFloat(btn.getAttribute('data-price') || '99.00');
+                        const unitPrice = Number.isFinite(parsedPrice) ? parsedPrice : 99.00;
+                        const cardImg = btn.closest('.card-hover')?.querySelector('img');
+                        const imgSrc = cardImg ? cardImg.getAttribute('src') : 'https://placehold.co/400x400/071226/d4af37?text=Borriffe+25ml';
+
+                        buttonToKey.set(btn, rawName);
+
+                        btn.addEventListener('click', () => {
+                            try {
+                                const existing = cartItems.get(rawName);
+                                if (existing) {
+                                    existing.qty += 1;
+                                } else {
+                                    cartItems.set(rawName, {
+                                        key: rawName,
+                                        name: rawName,
+                                        price: unitPrice,
+                                        qty: 1,
+                                        image: imgSrc
+                                    });
+                                }
+                                renderCartState();
+                            } catch (cartError) {
+                                console.error('Erro ao adicionar ao carrinho:', cartError);
+                            }
+                        });
+                    });
+                }
+
+                // Delegação de eventos para aumentar, diminuir e remover itens na seção #carrinho
+                if (cartItemsList) {
+                    cartItemsList.addEventListener('click', (event) => {
+                        try {
+                            const actionBtn = event.target.closest('[data-cart-action]');
+                            if (!actionBtn) return;
+
+                            const action = actionBtn.getAttribute('data-cart-action');
+                            const key = actionBtn.getAttribute('data-cart-key');
+                            if (!key || !cartItems.has(key)) return;
+
+                            const currentItem = cartItems.get(key);
+                            if (action === 'increase') {
+                                currentItem.qty += 1;
+                            } else if (action === 'decrease') {
+                                if (currentItem.qty > 1) {
+                                    currentItem.qty -= 1;
+                                } else {
+                                    cartItems.delete(key);
+                                }
+                            } else if (action === 'remove') {
+                                cartItems.delete(key);
+                            }
+
+                            renderCartState();
+                        } catch (itemActionError) {
+                            console.error('Erro ao atualizar item do carrinho:', itemActionError);
+                        }
+                    });
+                }
+
+                [clearCartBtn, cartSectionClearBtn].forEach((btn) => {
+                    if (!btn) return;
+                    btn.addEventListener('click', () => {
+                        try {
+                            clearAllCartItems();
+                        } catch (clearError) {
+                            console.error('Erro ao limpar o carrinho:', clearError);
+                        }
+                    });
+                });
+
+                renderCartState();
+            } catch (error) {
+                console.error('Erro ao inicializar a página:', error);
+            }
+        });
+    </script>
+</body>
+</html>
